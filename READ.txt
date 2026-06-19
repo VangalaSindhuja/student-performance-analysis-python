@@ -1,0 +1,21 @@
+Student Performance Analysis and Visualization Using Python
+
+This project analyzes student academic performance using Python.
+
+Features:
+- Total Marks Calculation
+- Percentage Calculation
+- Grade Assignment
+- Pass/Fail Classification
+- Topper Identification
+- Lowest Scorer Identification
+- Class Average Calculation
+- Top 3 Students Analysis
+- Data Visualization using Matplotlib
+- CSV Report Generation
+
+Technologies:
+- Python
+- Pandas
+- NumPy
+- Matplotlib
